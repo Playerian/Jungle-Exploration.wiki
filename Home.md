@@ -2,4 +2,4 @@
 Nothing new here.
 
 ## Jungle Map:
-https://www.desmos.com/calculator/xsdog28kik
+https://www.desmos.com/calculator/uizp7n3axi
